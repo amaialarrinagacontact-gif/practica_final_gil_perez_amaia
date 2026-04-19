@@ -1,0 +1,5 @@
+=== Métricas — Regresión Lineal ===
+
+MAE  (Mean Absolute Error):      5.3054
+RMSE (Root Mean Squared Error):  7.3148
+R²   (Coeficiente de det.):      0.6811

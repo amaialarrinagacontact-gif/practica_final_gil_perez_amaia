@@ -1,0 +1,10 @@
+MÉTODO: IQR
+Criterio: fuera de [Q1 - 1.5·IQR , Q3 + 1.5·IQR]
+
+transaction_date: 0 outliers (0.0%)
+house_age: 0 outliers (0.0%)
+dist_MRT: 37 outliers (8.9%)
+convenience_stores: 0 outliers (0.0%)
+latitude: 8 outliers (1.9%)
+longitude: 35 outliers (8.5%)
+price: 3 outliers (0.7%)

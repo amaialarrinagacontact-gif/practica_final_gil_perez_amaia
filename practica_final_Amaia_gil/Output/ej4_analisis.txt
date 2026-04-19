@@ -1,0 +1,33 @@
+=============================================================
+EJERCICIO 4 — Análisis del Residuo
+=============================================================
+
+ESTADÍSTICOS DESCRIPTIVOS
+--------------------------
+  Media             : 0.127078
+  Desviación típica : 3.222043
+  Asimetría (skew)  : -0.050917   (ruido ideal ≈ 0)
+  Curtosis (excess) : -0.061028   (ruido ideal ≈ 0)
+
+TEST DE NORMALIDAD — Jarque-Bera
+---------------------------------
+  Estadístico JB    : 1.1013
+  p-valor           : 0.576561
+  Conclusión        : No se rechaza normalidad (p > 0.05)
+
+TEST DE ESTACIONARIEDAD — ADF (Augmented Dickey-Fuller)
+--------------------------------------------------------
+  Estadístico ADF   : -39.9160
+  p-valor           : 0.000000
+  Conclusión        : El residuo ES estacionario (p ≤ 0.05)
+
+INTERPRETACIÓN GENERAL
+-----------------------
+  - Media del residuo (0.1271) muy próxima a 0 → correcto
+  - Std del residuo (3.2220) cercana al ruido inyectado (3.5) → coherente
+  - Asimetría ≈ 0 y curtosis ≈ 0 → distribución aproximadamente gaussiana
+  - Test JB: No se rechaza normalidad (p > 0.05)
+  - Test ADF: El residuo ES estacionario (p ≤ 0.05)
+  - Las gráficas ACF/PACF muestran si las autocorrelaciones caen dentro
+    de las bandas de confianza → residuo compatible con ruido blanco gaussiano
+=============================================================

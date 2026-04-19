@@ -1,0 +1,6 @@
+=== Métricas — Regresión Logística (weighted) ===
+
+Accuracy :  0.6506
+Precision:  0.6934
+Recall   :  0.6506
+F1-score :  0.6586
